@@ -1,23 +1,15 @@
-Following steps to setup bride for development of bride:
+Following steps to setup bride for development of bride.
 
-*  mkdir ~/git/bride_ws                  (or somewhere else)
-*    cd git/bride_ws/
-*    rosws init
-*    rosws set bride https://github.com/ipa320/bride.git --git --version=develop  (or use your github fork instead)
-*    rosws update bride
-*    rosws merge /opt/ros/groovy/.rosinstall
-*    source setup.bash
-*    roscd bride
-*    make
-*    rosrun bride eclipse
-
-After opening Eclipse go to Help->Install new Software. After changing "Work with" to "All available sites" search for "GMF". Now select GMF Tooling and GMF Tooling SDK as shown below:
-![GMF Installing](https://dl.dropboxusercontent.com/s/kofftflrh2sqzho/Screenshot%20from%202013-06-27%2009%3A45%3A49.png?token_hash=AAHuVAgNKIkS_U0VCeYMWAoeq-y7pEp0xOiL9diydSOMYA&dl=1)
-
-No finish the installer. Instead of restarting automatically, select "No" and close Eclipse manually. Now restart using "rosrun bride eclipse".
+*  source /opt/ros/groovy/setup.sh              (if not done already)
+*  mkdir -p ~/git/bride_ws/src                  (or somewhere else)
+*  cd git/bride_ws/src
+*  catkin_init_workspace
+*  git clone https://github.com/ipa320/bride.git
+*  cd ..
+*  catkin_make
 
 Now import the following packages using Import -> Existing Project into Workspace.
-From bride/bride_base/source/bride import:
+From bride/bride_base import:
 
 * org.best_of_robotics.bride
 * org.best_of_robotics.bride.ui
@@ -41,7 +33,6 @@ Now open the file org.ros.model.ros/model/ros.genmodel and select Ros. Now right
 Afterwards go to the org.ros.model.ros.diagram/model/ folder and open the ros.gmfgen file. Right-click the first item and select "Generate diagram code". Repeat the same for the files ros_package.gmfgen and ros_coordinator.gmfgen.
 
 Now select Run Configurations from the "Run" menu. Double click "Eclipse Application" and give the application a name (e.g. "BRIDE Development"). Press "Apply" and then "Run". You now have a BRIDE instance running based on the code you develop in the parent instance. 
-
 
 
 
