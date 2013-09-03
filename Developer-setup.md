@@ -7,6 +7,7 @@ Following steps to setup bride for development of bride.
 *  git clone https://github.com/ipa320/bride.git
 *  cd ..
 *  catkin_make
+*  source develop/setup.sh
 
 Now import the following packages using Import -> Existing Project into Workspace.
 From bride/bride_base import:
