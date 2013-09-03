@@ -8,6 +8,7 @@ Following steps to setup bride for development of bride.
 *  cd ..
 *  catkin_make
 *  source devel/setup.sh
+*  rosrun bride eclipse
 
 Now import the following packages using Import -> Existing Project into Workspace.
 From bride/bride_base import:
