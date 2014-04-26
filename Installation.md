@@ -2,7 +2,7 @@ To install BRIDE you have to options: Installing it as a separate eclipse instan
 
 ## Installation of BRIDE from apt-repositories
 
-* sudo apt-get install ros-hydro-bride*
+* sudo apt-get install ros-hydro-bride
 
 ## Installation of BRIDE as separate instance
 
