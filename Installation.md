@@ -1,10 +1,10 @@
 To install BRIDE you have to options: Installing it as a separate eclipse instance or to integrate it into your existing eclipse instance. If you are new to eclipse we highly recommend the first option.
 
-## Installation of BRIDE from apt-repositories
+## Installation of released version BRIDE from apt-repositories (recommended)
 
 * sudo apt-get install ros-indigo-bride
 
-## Installation of BRIDE as separate instance
+## Installation of BRIDE as separate instance (for BRIDE developers)
 
 *  mkdir -p ~/git/bride_ws/src                  (or somewhere else)
 *  cd git/bride_ws/src
